@@ -1,0 +1,23 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "things-to-watch",
+  "compatibility_date": "2026-11-26",
+  "main": "src/worker.js",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "things-to-watch",
+      // Paste the id printed by `npx wrangler d1 create things-to-watch`
+      "database_id": "52785696-dfdc-4c30-9484-46a9f13b05f7",
+      "migrations_dir": "migrations",
+      "remote": true,
+    },
+  ],
+  // To use your own domain, add:
+  "routes": [{ "pattern": "watch.giodots.com", "custom_domain": true }],
+}

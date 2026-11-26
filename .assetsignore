@@ -1,0 +1,13 @@
+# Files in this folder that shouldn't be published as part of the website
+wrangler.jsonc
+README.md
+src
+migrations
+package.json
+package-lock.json
+.dev.vars
+.git
+.gitignore
+.wrangler
+node_modules
+.assetsignore
